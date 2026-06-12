@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EduPrime Academy Gallery – Classrooms, result celebrations, workshops, events and campus life." />
+  <title>Gallery – EduPrime Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo"><div class="logo-icon"><i class="fas fa-atom"></i></div><span><span class="logo-edu">Edu</span><span class="logo-prime">Prime</span> <span class="logo-academy">Academy</span></span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html"      class="nav-link">Home</a></li>
+        <li><a href="about.html"      class="nav-link">About</a></li>
+        <li><a href="programs.html"   class="nav-link">Programs</a></li>
+        <li><a href="studyplans.html" class="nav-link">Study Plans</a></li>
+        <li><a href="results.html"    class="nav-link">Results</a></li>
+        <li><a href="gallery.html"    class="nav-link active">Gallery</a></li>
+        <li><a href="faq.html"        class="nav-link">FAQ</a></li>
+        <li><a href="contact.html"    class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon" id="themeIcon"></i></button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Enroll Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="container page-hero-content">
+      <div class="page-breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Gallery</span></div>
+      <h1>Inside <span class="gradient-text">EduPrime Academy</span></h1>
+      <p>Classrooms, doubt sessions, result celebrations, workshops — and the moments that define us.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION (full page, expanded) -->
+  <section class="gallery section">
+    <div class="container">
+      <div class="gallery-filter" data-reveal>
+        <button class="filter-btn active" data-gfilter="all">All</button>
+        <button class="filter-btn" data-gfilter="training">Classes</button>
+        <button class="filter-btn" data-gfilter="workshop">Workshops</button>
+        <button class="filter-btn" data-gfilter="event">Events</button>
+        <button class="filter-btn" data-gfilter="intern">Results</button>
+      </div>
+
+      <div class="gallery-bento" id="galleryGrid" data-reveal>
+        <div class="gb-item gb-featured" data-gcat="training">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80" alt="Classroom" loading="lazy" />
+          <div class="gb-play"><i class="fas fa-play"></i></div>
+          <div class="gb-overlay"><span class="gb-cat">Classes</span><div class="gb-title">Live Classroom Teaching</div><div class="gb-sub">IITian & MBBS faculty — every chapter, every day</div></div>
+          <span class="gb-num">01</span>
+        </div>
+        <div class="gb-item gb-tall" data-gcat="workshop">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&q=80" alt="Workshop" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Workshop</span><div class="gb-title">Problem-Solving Workshop</div></div>
+          <span class="gb-num">02</span>
+        </div>
+        <div class="gb-item gb-small" data-gcat="event">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&q=80" alt="Science Fest" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Event</span><div class="gb-title">Annual Science Fest</div></div>
+          <span class="gb-num">03</span>
+        </div>
+        <div class="gb-item gb-small" data-gcat="intern">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=500&q=80" alt="Result" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Results</span><div class="gb-title">Result Celebration 2024</div></div>
+          <span class="gb-num">04</span>
+        </div>
+        <div class="gb-item gb-wide" data-gcat="intern">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=80" alt="Toppers" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Results</span><div class="gb-title">NEET & JEE Topper Felicitation — Batch 2024</div></div>
+          <span class="gb-num">05</span>
+        </div>
+        <div class="gb-item gb-med" data-gcat="training">
+          <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?w=500&q=80" alt="Doubt" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Classes</span><div class="gb-title">Evening Doubt Session</div></div>
+          <span class="gb-num">06</span>
+        </div>
+        <div class="gb-item gb-small" data-gcat="workshop">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&q=80" alt="Chemistry Lab" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Workshop</span><div class="gb-title">Chemistry Lab Session</div></div>
+          <span class="gb-num">07</span>
+        </div>
+        <div class="gb-item gb-small" data-gcat="event">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&q=80" alt="Farewell" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Event</span><div class="gb-title">Batch Farewell Ceremony</div></div>
+          <span class="gb-num">08</span>
+        </div>
+        <div class="gb-item gb-small" data-gcat="training">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&q=80" alt="Lecture" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Classes</span><div class="gb-title">Physics Lecture</div></div>
+          <span class="gb-num">09</span>
+        </div>
+        <div class="gb-item gb-med" data-gcat="intern">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&q=80" alt="Group Study" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Results</span><div class="gb-title">Topper Orientation Day</div></div>
+          <span class="gb-num">10</span>
+        </div>
+        <div class="gb-item gb-small" data-gcat="workshop">
+          <img src="https://images.unsplash.com/photo-1532094349884-543559a8e9e8?w=400&q=80" alt="Biology Lab" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Workshop</span><div class="gb-title">Biology Diagram Workshop</div></div>
+          <span class="gb-num">11</span>
+        </div>
+        <div class="gb-item gb-small" data-gcat="event">
+          <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=400&q=80" alt="Parent Meeting" loading="lazy" />
+          <div class="gb-overlay"><span class="gb-cat">Event</span><div class="gb-title">Parent-Teacher Meeting</div></div>
+          <span class="gb-num">12</span>
+        </div>
+      </div>
+
+      <div class="gallery-stats" data-reveal>
+        <div class="gstat"><strong>10,000+</strong><span>Selections in 18 Yrs</span></div>
+        <div class="gstat"><strong>500+</strong><span>AIIMS / IIT Ranks</span></div>
+        <div class="gstat"><strong>50+</strong><span>Events / Year</span></div>
+        <div class="gstat"><strong>6</strong><span>City Centres</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="footer-top"><div class="container footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo footer-logo"><div class="logo-icon"><i class="fas fa-atom"></i></div><span><span class="logo-edu">Edu</span><span class="logo-prime">Prime</span> <span class="logo-academy">Academy</span></span></a><p>India's most trusted NEET &amp; JEE coaching since 2007.</p><div class="social-links"><a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a></div></div>
+    <div class="footer-col"><h4>Quick Links</h4><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="studyplans.html">Study Plans</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul></div>
+    <div class="footer-col"><h4>Programs</h4><ul><li><a href="programs.html">NEET 2-Year</a></li><li><a href="programs.html">JEE 2-Year</a></li><li><a href="programs.html">Dropper Batch</a></li><li><a href="programs.html">Crash Course</a></li></ul></div>
+    <div class="footer-col"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Admissions</a></li><li><a href="results.html">Results</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+  </div></div><div class="footer-bottom"><div class="container footer-bottom-inner"><p>&copy; 2025 EduPrime Academy. All rights reserved.</p><div class="footer-badges"><span><i class="fas fa-shield-alt"></i> ISO 9001:2015</span><span><i class="fas fa-award"></i> Best Coaching 2024</span></div></div></div></footer>
+
+  <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span class="fab-tooltip">Chat with us</span></a>
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
+

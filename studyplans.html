@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EduPrime Academy Study Plans – Subject-wise preparation strategy for NEET & JEE. Physics, Chemistry, Biology & Mathematics." />
+  <title>Study Plans – EduPrime Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-atom"></i></div>
+        <span><span class="logo-edu">Edu</span><span class="logo-prime">Prime</span> <span class="logo-academy">Academy</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html"      class="nav-link">Home</a></li>
+        <li><a href="about.html"      class="nav-link">About</a></li>
+        <li><a href="programs.html"   class="nav-link">Programs</a></li>
+        <li><a href="studyplans.html" class="nav-link active">Study Plans</a></li>
+        <li><a href="results.html"    class="nav-link">Results</a></li>
+        <li><a href="gallery.html"    class="nav-link">Gallery</a></li>
+        <li><a href="faq.html"        class="nav-link">FAQ</a></li>
+        <li><a href="contact.html"    class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon" id="themeIcon"></i></button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Enroll Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="container page-hero-content">
+      <div class="page-breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Study Plans</span></div>
+      <h1>Our <span class="gradient-text">Study Plans</span></h1>
+      <p>A structured, proven system that has produced AIR Top 100 rankers — year after year.</p>
+    </div>
+  </section>
+
+  <!-- SUBJECT PLANS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Subject Strategy</span>
+        <h2 class="section-title">How We Teach <span class="gradient-text">Every Subject</span></h2>
+        <p class="section-sub">Each subject gets a dedicated expert, structured notes, daily practice and bi-weekly tests.</p>
+      </div>
+
+      <div class="subject-tabs" data-reveal>
+        <button class="subj-tab active" data-tab="physics"><i class="fas fa-atom"></i> Physics</button>
+        <button class="subj-tab" data-tab="chemistry"><i class="fas fa-flask"></i> Chemistry</button>
+        <button class="subj-tab" data-tab="biology"><i class="fas fa-dna"></i> Biology</button>
+        <button class="subj-tab" data-tab="maths"><i class="fas fa-square-root-alt"></i> Mathematics</button>
+      </div>
+
+      <div class="subject-panels">
+        <div class="subj-panel active" id="tab-physics">
+          <div class="subj-panel-inner">
+            <div class="subj-info" data-reveal>
+              <span class="section-tag">Physics</span>
+              <h2 class="section-title" style="text-align:left">Concepts First, <span class="gradient-text">Problems Second</span></h2>
+              <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px">Physics at EduPrime starts with building unshakeable conceptual clarity before moving to numerical problem-solving. Our IIT-trained faculty uses real-world analogies to make every concept stick.</p>
+              <div class="why-list">
+                <div class="why-item"><div class="why-icon"><i class="fas fa-book"></i></div><div><strong>100+ Hours of Lecture</strong><p>Complete NEET & JEE Physics syllabus with chapter-wise depth and daily assignments.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-pencil-alt"></i></div><div><strong>Daily Problem Sets</strong><p>15–20 problems every day — easy to JEE Advanced level — building speed and accuracy.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-flask"></i></div><div><strong>Formula & Theory Notes</strong><p>Colour-coded compact formula booklets for quick revision before exams.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-chart-bar"></i></div><div><strong>Bi-weekly Chapter Tests</strong><p>Every 2 weeks — chapter test, performance analysis and weak-area feedback.</p></div></div>
+              </div>
+            </div>
+            <div class="subj-image" data-reveal-right>
+              <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=500&q=80" alt="Physics class" style="border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow-xl)" />
+              <div class="subj-stat-cards">
+                <div class="ssc glass-card"><strong>100+</strong><span>Hours of lecture</span></div>
+                <div class="ssc glass-card"><strong>15+</strong><span>Years PYQ practice</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subj-panel" id="tab-chemistry">
+          <div class="subj-panel-inner">
+            <div class="subj-info" data-reveal>
+              <span class="section-tag">Chemistry</span>
+              <h2 class="section-title" style="text-align:left">NCERT is the <span class="gradient-text">Bible Here</span></h2>
+              <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px">For both NEET and JEE, Chemistry begins and ends with NCERT. Our Chemistry team goes line-by-line through every NCERT chapter while building deep conceptual understanding for Physical and Organic Chemistry.</p>
+              <div class="why-list">
+                <div class="why-item"><div class="why-icon"><i class="fas fa-book-open"></i></div><div><strong>NCERT Line-by-Line</strong><p>Every line, diagram and table from NCERT Chemistry — nothing is skipped.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-list"></i></div><div><strong>Reaction Chart Booklets</strong><p>Comprehensive Organic Chemistry reaction charts with mechanism mnemonics.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-brain"></i></div><div><strong>Inorganic Mnemonics</strong><p>Memory techniques for d-block, coordination compounds and p-block elements.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-chart-bar"></i></div><div><strong>Weekly Chemistry Tests</strong><p>Every week — chapter-wise chemistry tests with detailed solution videos.</p></div></div>
+              </div>
+            </div>
+            <div class="subj-image" data-reveal-right>
+              <img src="https://images.unsplash.com/photo-1532094349884-543559a8e9e8?w=500&q=80" alt="Chemistry lab" style="border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow-xl)" />
+              <div class="subj-stat-cards">
+                <div class="ssc glass-card"><strong>3 Parts</strong><span>Organic / Inorganic / Physical</span></div>
+                <div class="ssc glass-card"><strong>5,000+</strong><span>MCQ practice bank</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subj-panel" id="tab-biology">
+          <div class="subj-panel-inner">
+            <div class="subj-info" data-reveal>
+              <span class="section-tag">Biology — NEET</span>
+              <h2 class="section-title" style="text-align:left">Score 360/360 in <span class="gradient-text">Biology</span></h2>
+              <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px">Biology is the game-changer in NEET. 360 out of 720 marks come from Biology. Our Biology faculty are MBBS graduates who teach with clinical precision — every assertion-reason type, every diagram question covered.</p>
+              <div class="why-list">
+                <div class="why-item"><div class="why-icon"><i class="fas fa-book"></i></div><div><strong>NCERT-Based 360° Prep</strong><p>Complete Botany and Zoology from Class 11 & 12 NCERT with additional reference material.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-pencil-ruler"></i></div><div><strong>Diagram-Based Notes</strong><p>Labelled diagrams for every chapter — practiced weekly until perfect.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-database"></i></div><div><strong>10,000+ MCQ Bank</strong><p>The largest chapter-wise MCQ bank for NEET Biology — PYQs + new pattern questions.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-stopwatch"></i></div><div><strong>Daily 50-Q Practice</strong><p>50 MCQs every day — building the accuracy and speed needed for NEET's 200 questions.</p></div></div>
+              </div>
+            </div>
+            <div class="subj-image" data-reveal-right>
+              <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=500&q=80" alt="Biology class" style="border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow-xl)" />
+              <div class="subj-stat-cards">
+                <div class="ssc glass-card"><strong>360</strong><span>Marks in NEET</span></div>
+                <div class="ssc glass-card"><strong>10K+</strong><span>MCQ practice bank</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subj-panel" id="tab-maths">
+          <div class="subj-panel-inner">
+            <div class="subj-info" data-reveal>
+              <span class="section-tag">Mathematics — JEE</span>
+              <h2 class="section-title" style="text-align:left">From Basics to <span class="gradient-text">IIT-Level</span></h2>
+              <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px">JEE Mathematics demands both conceptual depth and speed. Our IITian Maths faculty build students from fundamentals to the toughest JEE Advanced problems — with proven shortcut techniques and pattern recognition training.</p>
+              <div class="why-list">
+                <div class="why-item"><div class="why-icon"><i class="fas fa-superscript"></i></div><div><strong>IIT-Level Exercises</strong><p>Problem sets graded from JEE Main to JEE Advanced level for every chapter.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-tachometer-alt"></i></div><div><strong>Shortcut Techniques</strong><p>EduPrime's proprietary tricks for Calculus, Permutation-Combination and Probability.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-history"></i></div><div><strong>15+ Years PYQ Practice</strong><p>Systematic practice of JEE Main and JEE Advanced papers from 2009 to 2024.</p></div></div>
+                <div class="why-item"><div class="why-icon"><i class="fas fa-stopwatch"></i></div><div><strong>Speed & Accuracy Drills</strong><p>Timed 30-minute problem sessions — simulating real exam pressure and building stamina.</p></div></div>
+              </div>
+            </div>
+            <div class="subj-image" data-reveal-right>
+              <img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?w=500&q=80" alt="Maths class" style="border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow-xl)" />
+              <div class="subj-stat-cards">
+                <div class="ssc glass-card"><strong>300+</strong><span>Marks in JEE</span></div>
+                <div class="ssc glass-card"><strong>15yr</strong><span>PYQ analysis</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAILY SCHEDULE -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Daily Routine</span>
+        <h2 class="section-title">A Day at <span class="gradient-text">EduPrime Academy</span></h2>
+        <p class="section-sub">Structure, consistency and discipline — the three pillars of every topper's journey.</p>
+      </div>
+      <div class="schedule-grid" data-reveal>
+        <div class="sch-item glass-card"><div class="sch-time">6:30 AM</div><div class="sch-event"><strong>Morning Assembly & Motivation</strong><p>Daily motivation talk, current affairs in science and exam news updates.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">7:00 AM</div><div class="sch-event"><strong>Subject Lecture 1</strong><p>90-minute deep-dive lecture by subject expert with whiteboard teaching.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">8:45 AM</div><div class="sch-event"><strong>Subject Lecture 2</strong><p>Second subject lecture with notes distribution and in-class Q&A.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">10:30 AM</div><div class="sch-event"><strong>Break + Self Study</strong><p>Breakfast break followed by 30-minute self study using the morning lecture notes.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">11:15 AM</div><div class="sch-event"><strong>Subject Lecture 3</strong><p>Third subject for the day — complete coverage of all 3/4 subjects daily.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">1:00 PM</div><div class="sch-event"><strong>Lunch Break</strong><p>Lunch break — hostel students get nutritious meals at the mess.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">2:00 PM</div><div class="sch-event"><strong>Practice Session</strong><p>Daily MCQ & numerical practice — 80–100 questions timed and self-checked.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">4:00 PM</div><div class="sch-event"><strong>Daily Mini-Test (20Q)</strong><p>20-question rapid test from previous day's topic — graded and discussed.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">5:00 PM</div><div class="sch-event"><strong>Doubt Clearing Session</strong><p>2-hour open doubt session — any chapter, any concept, any faculty member.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">7:00 PM</div><div class="sch-event"><strong>Self Study + Revision</strong><p>Personal study time in library / hostel study room — faculty available on request.</p></div></div>
+        <div class="sch-item glass-card"><div class="sch-time">9:00 PM</div><div class="sch-event"><strong>Day Wrap-up & Lights Out</strong><p>Hostel lights-out at 10 PM — proper sleep is part of the preparation strategy.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTION JOURNEY TIMELINE (reused from index) -->
+  <section class="section">
+    <div class="container">
+      <div class="roadmap" data-reveal>
+        <h3 class="roadmap-title">Your Path to Selection</h3>
+        <div class="timeline">
+          <div class="timeline-item"><div class="tl-dot"><i class="fas fa-pen-to-square"></i></div><div class="tl-content glass-card"><h4>Free Demo Class & Counselling</h4><p>Attend a live class, take a diagnostic test and get a personalised study plan.</p><span class="tl-step">Step 1</span></div></div>
+          <div class="timeline-item"><div class="tl-dot"><i class="fas fa-clipboard-check"></i></div><div class="tl-content glass-card"><h4>Enroll & Batch Allocation</h4><p>Complete admission and get placed in the right batch based on your level.</p><span class="tl-step">Step 2</span></div></div>
+          <div class="timeline-item"><div class="tl-dot"><i class="fas fa-book-open"></i></div><div class="tl-content glass-card"><h4>Structured Classroom Learning</h4><p>Daily 6–8 hours of teaching, notes, assignments and evening doubt sessions.</p><span class="tl-step">Step 3</span></div></div>
+          <div class="timeline-item"><div class="tl-dot"><i class="fas fa-chart-bar"></i></div><div class="tl-content glass-card"><h4>Regular Tests & Analysis</h4><p>Weekly tests, monthly full mocks, rank predictor and weak-area identification.</p><span class="tl-step">Step 4</span></div></div>
+          <div class="timeline-item"><div class="tl-dot"><i class="fas fa-trophy"></i></div><div class="tl-content glass-card"><h4>Crack the Exam & Get Your Dream College</h4><p>With consistent effort and EduPrime guidance, secure your seat in AIIMS or IIT.</p><span class="tl-step">Step 5</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo footer-logo"><div class="logo-icon"><i class="fas fa-atom"></i></div><span><span class="logo-edu">Edu</span><span class="logo-prime">Prime</span> <span class="logo-academy">Academy</span></span></a>
+          <p>India's most trusted NEET &amp; JEE coaching institute since 2007.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="studyplans.html">Study Plans</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Programs</h4><ul><li><a href="programs.html">NEET 2-Year</a></li><li><a href="programs.html">JEE 2-Year</a></li><li><a href="programs.html">Dropper Batch</a></li><li><a href="programs.html">Crash Course</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Admissions</a></li><li><a href="results.html">Results</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><p>&copy; 2025 EduPrime Academy. All rights reserved.</p><div class="footer-badges"><span><i class="fas fa-shield-alt"></i> ISO 9001:2015</span><span><i class="fas fa-award"></i> Best Coaching 2024</span></div></div></div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span class="fab-tooltip">Chat with us</span></a>
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
+
